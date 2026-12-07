@@ -30,15 +30,15 @@
   resolved "https://registry.yarnpkg.com/@actions/io/-/io-3.0.2.tgz#6f89b27a159d109836d983efa283997c23b92284"
   integrity sha512-nRBchcMM+QK1pdjO7/idu86rbJI5YHUKCvKs0KxnSYbVe3F51UfGxuZX4Qy/fWlp6l7gWFwIkrOzN+oUK03kfw==
 
-"@automatons/parser@^1.2.89":
-  version "1.2.89"
-  resolved "https://registry.yarnpkg.com/@automatons/parser/-/parser-1.2.89.tgz#ad7bd94168f6d91583349f860b99f7d1f9692f1f"
-  integrity sha512-TGVkoHgI57brqkWBvrAXaCug65UQtmgRb2Cdw6cIKad1KvCSfunafoReUaW5+5IbFkaSIBcNZ6jylgmetrtZgA==
+"@automatons/parser@^1.2.90":
+  version "1.2.90"
+  resolved "https://registry.yarnpkg.com/@automatons/parser/-/parser-1.2.90.tgz#a2b4c5f95df83b6dc9416aeb1077d8bd8bb2097c"
+  integrity sha512-0BeEa2d9H61vkanxY8KCmrxnmW+WIt3ghaLhTN1tg8KpI2QlmorRDvjrRb93xG553HzugSfUtiYTT0dMrx5PCA==
   dependencies:
-    "@automatons/tools" "^2.2.59"
+    "@automatons/tools" "^2.2.60"
     change-case "^5.4.4"
 
-"@automatons/tools@^2.2.59", "@automatons/tools@^2.2.60":
+"@automatons/tools@^2.2.60":
   version "2.2.62"
   resolved "https://registry.yarnpkg.com/@automatons/tools/-/tools-2.2.62.tgz#8fa1cf717822a841fdaf689472c66ca2d95e9ab1"
   integrity sha512-3erQ9/adc48h3bWmqATT0+HfIx+dZxMCmMliFLMcPuwto6nRof8xAjFlx6SBZQFasRZCa/JYi5Eqo0vuFH52NQ==
