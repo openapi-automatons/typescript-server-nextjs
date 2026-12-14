@@ -38,10 +38,10 @@
     "@automatons/tools" "^2.2.62"
     change-case "^5.4.4"
 
-"@automatons/tools@^2.2.60", "@automatons/tools@^2.2.62":
-  version "2.2.65"
-  resolved "https://registry.yarnpkg.com/@automatons/tools/-/tools-2.2.65.tgz#befe5225363f8f45749481cd502704eb70f9fd5d"
-  integrity sha512-ghs02TQvER6JnCRpmiAcd9G4tCTJ1zHdhehBmtscQldxM6s6I7hrXnDbUALqsGBLpOQc+VAjA+AKhR1xheJ+8Q==
+"@automatons/tools@^2.2.62", "@automatons/tools@^2.2.66":
+  version "2.2.66"
+  resolved "https://registry.yarnpkg.com/@automatons/tools/-/tools-2.2.66.tgz#c2cd58e3365c71dfd4b95872c68a39daf7610cf9"
+  integrity sha512-HXf2xTgQzCsHvkshkfr0ocEhA0s989opRuKTz6wjpu8hvRq1znC7npg9HkuYqKl5ag/Gg7UHwJykSGCRyULlfQ==
   dependencies:
     js-yaml "^5.5.1"
 
