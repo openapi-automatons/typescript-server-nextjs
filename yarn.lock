@@ -38,12 +38,12 @@
     "@automatons/tools" "^2.2.66"
     change-case "^5.4.4"
 
-"@automatons/tools@^2.2.66":
-  version "2.2.67"
-  resolved "https://registry.yarnpkg.com/@automatons/tools/-/tools-2.2.67.tgz#ac61239da4b0b395408343dee0217e163763266d"
-  integrity sha512-Vl/TH7SxAigZz9aVFZ1VNcuMUs8fLMRMsMqMpOGRks3fd17KzS1/tomuIDRjhH32RyZlbijjrzRNHAg0a5To+A==
+"@automatons/tools@^2.2.66", "@automatons/tools@^2.2.69":
+  version "2.2.69"
+  resolved "https://registry.yarnpkg.com/@automatons/tools/-/tools-2.2.69.tgz#b6339e4b9ad806fb874e486b1bcd6f041b458c94"
+  integrity sha512-m/M4V6whX7riIIx5oO1JuTy5YH7SJHXu9sPNtSeM/pTBfKcdCGgeAIV/yZeVxxF5C2CR8FW3Fg+np7AhNekJtQ==
   dependencies:
-    js-yaml "^5.5.1"
+    js-yaml "^5.6.0"
 
 "@babel/code-frame@^7.0.0", "@babel/code-frame@^7.26.2", "@babel/code-frame@^7.29.7":
   version "7.29.7"
@@ -3335,7 +3335,7 @@ js-yaml@^4.1.0:
   dependencies:
     argparse "^2.0.1"
 
-js-yaml@^5.5.1:
+js-yaml@^5.6.0:
   version "5.6.0"
   resolved "https://registry.yarnpkg.com/js-yaml/-/js-yaml-5.6.0.tgz#e17aa1605da9959a9e04b758a721eaeae2730c15"
   integrity sha512-fF1WnlbTX3gxmLf3gjj8qXnXFVMA1E7UcYQeUhI+FwyvAVE5kxaGqJWBIqBVyyxItIGfo3wU3xRzBJxR6iSG1g==
