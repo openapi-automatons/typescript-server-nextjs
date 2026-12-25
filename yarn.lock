@@ -1534,12 +1534,12 @@
   resolved "https://registry.yarnpkg.com/@swc/helpers/-/helpers-0.5.24.tgz#b1a41a35fcfb1413564981be1bab04b46168961b"
   integrity sha512-6tcXo4kA8HgGO7AVmawB57RYi/piBPYVHVcO6dXjX+SZw8GoHmi262sp4v2Ha2kNP9Cx84qei27yT+fjS1lxgg==
 
-"@ts-morph/common@~0.29.0":
-  version "0.29.0"
-  resolved "https://registry.yarnpkg.com/@ts-morph/common/-/common-0.29.0.tgz#bb1ed737f309c8270bb2e92207066343c1302ae2"
-  integrity sha512-35oUmphHbJvQ/+UTwFNme/t2p3FoKiGJ5auTjjpNTop2dyREspirjMy82PLSC1pnDJ8ah1GU98hwpVt64YXQsg==
+"@ts-morph/common@~0.30.0":
+  version "0.30.0"
+  resolved "https://registry.yarnpkg.com/@ts-morph/common/-/common-0.30.0.tgz#08049d58fc8c050b7830ea83ad5b17d3c30547cc"
+  integrity sha512-Hs2ZnPep+xX/q0bVp8kM5pqUuZ6SxEXYN4eSet71lQmTS+ydtMt8/klZfsHC16oGCnErzqyAcrVLK42UmoOJHg==
   dependencies:
-    minimatch "^10.0.1"
+    minimatch "^11.0.1"
     path-browserify "^1.0.1"
     tinyglobby "^0.2.14"
 
@@ -3790,7 +3790,7 @@ mimic-fn@^4.0.0:
   resolved "https://registry.yarnpkg.com/mimic-fn/-/mimic-fn-4.0.0.tgz#60a90550d5cb0b239cca65d893b1a53b29871ecc"
   integrity sha512-vqiC06CuhBTUdZH+RYl8sFrL096vA45Ok5ISO6sE/Mr1jRbGH4Csnhi8f3wKVl7x8mO4Au7Ir9D3Oyv1VYMFJw==
 
-minimatch@^10.0.1, minimatch@^10.0.3, minimatch@^10.1.1, minimatch@^10.2.2, minimatch@^10.2.5:
+minimatch@^10.0.3, minimatch@^10.1.1, minimatch@^10.2.2, minimatch@^10.2.5:
   version "10.2.6"
   resolved "https://registry.yarnpkg.com/minimatch/-/minimatch-10.2.6.tgz#fd956bbe0b77241e9f15ac5dccb1c638060968ef"
   integrity sha512-vpLQEs+VLCr1nU0BXS07maYoFwlDAH0gngQuuttxIwutDFEMHq2blX+8vpgxDdK3J1PwjCJiep77OitTZ4Ll1A==
@@ -5289,12 +5289,12 @@ ts-interface-checker@^0.1.9:
   resolved "https://registry.yarnpkg.com/ts-interface-checker/-/ts-interface-checker-0.1.13.tgz#784fd3d679722bc103b1b4b8030bcddb5db2a699"
   integrity sha512-Y/arvbn+rrz3JCKl9C4kVNfTfSm2/mEp5FSz5EsZSANGPSlQrpRI5M4PKF+mJnE52jOO90PnPSc3Ur3bTQw0gA==
 
-ts-morph@^28.0.0:
-  version "28.0.0"
-  resolved "https://registry.yarnpkg.com/ts-morph/-/ts-morph-28.0.0.tgz#cd3ebdf89742a32b06ea7327df6445364ee26631"
-  integrity sha512-Wp3tnZ2bzwxyTZMtgWVzXDfm7lB1Drz+y9DmmYH/L702PQhPyVrp3pkou3yIz4qjS14GY9kcpmLiOOMvl8oG1g==
+ts-morph@^29.0.1:
+  version "29.0.1"
+  resolved "https://registry.yarnpkg.com/ts-morph/-/ts-morph-29.0.1.tgz#ac4436b82ada9a1d60e01ffa3d56c596d8c27ff5"
+  integrity sha512-4ETdNsqIwDVdn9t28qxSLvn3hcvBU6TQ8pWq/vJ9J8ZWjORNyAd0nHAI7DYGQpza9BXpZRC0QH1cOLN/Ntrinw==
   dependencies:
-    "@ts-morph/common" "~0.29.0"
+    "@ts-morph/common" "~0.30.0"
     code-block-writer "^13.0.3"
 
 tslib@^2.4.0:
