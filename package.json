@@ -41,7 +41,7 @@
     "@automatons/parser": "^1.2.111",
     "@automatons/tools": "^2.2.66",
     "prettier": "^3.10.3",
-    "ts-morph": "^29.0.1"
+    "ts-morph": "^29.1.0"
   },
   "peerDependencies": {
     "next": "^15 || ^16",
